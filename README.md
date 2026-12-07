@@ -1,1 +1,1 @@
-# GUI-APP
+Dự án “Xây dựng ứng dụng gọi món và thanh toán tại quán đồ uống” được thực hiện nhằm số hóa quy trình tiếp nhận đơn hàng tại quầy hoặc tại bàn, tự động hóa khâu tính toán chi phí theo thời gian thực và xuất hóa đơn thanh toán nhanh chóng, chính xác.
