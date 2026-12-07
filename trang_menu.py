@@ -324,6 +324,7 @@ def tao_trang_menu(parent, ham_quay_lai, ham_tao_don_moi_chuyen_trang):
         tt_btn.config(state="normal")
         for rb in danh_sach_rb_phuong_thuc:
             rb.config(state="normal")
+        them_coc()
 
     def cap_nhat_khach_hang(ten, ban):
         thong_tin_khach["ten"] = ten
